@@ -208,7 +208,7 @@
     "title": "Software Defined <span>Networking</span>",
     "description": "Automatiseer en orkestreer je netwerkinfrastructuur met beproefde open-source tooling.",
     "metaTitle": "Software Defined Networking & netwerkautomatisering (WFO)",
-    "metaDesc": "Netwerkautomatisering en orkestratie met de Workflow Orchestrator (WFO), bewezen in enterprise-omgevingen.",
+    "metaDesc": "Netwerkautomatisering met de Workflow Orchestrator (WFO): managed hosting in de EU, consultancy en SLA's, bewezen in enterprise-omgevingen.",
     "faq": [
       {
         "question": "Wat is de Workflow Orchestrator (WFO)?",
@@ -225,6 +225,18 @@
       {
         "question": "Kunnen jullie de WFO integreren met onze bestaande netwerkstack?",
         "answer": "Ja. We verbinden het met Netbox voor IPAM/DCIM, Ansible voor apparaatconfiguratie via LSO, en je interne systemen via custom API's."
+      },
+      {
+        "question": "Waar hosten jullie de Workflow Orchestrator?",
+        "answer": "Op AWS ECS in een EU-regio, of op soevereine Kubernetes bij Europese providers. In beide gevallen blijft je data in de EU. We helpen je kiezen op basis van je compliance-eisen en je bestaande infrastructuur."
+      },
+      {
+        "question": "Wat kost WFO-hosting, consultancy of een SLA?",
+        "answer": "Prijzen zijn op aanvraag, want elk traject is maatwerk. De omvang van je netwerk, het aantal omgevingen en het supportniveau dat je nodig hebt spelen allemaal mee. Neem contact op, dan sturen we een voorstel dat past."
+      },
+      {
+        "question": "Kunnen we met consultancy beginnen en later overstappen op hosting?",
+        "answer": "Ja. Veel teams beginnen met een workshop of hulp bij hun domeinmodel en workflows, en dragen later hosting en support aan ons over. Diensten zijn te combineren en op elk moment op of af te schalen."
       }
     ],
     "wfoTitle": "Workflow Orchestrator (WFO)",
@@ -349,7 +361,51 @@
     "relatedTitle": "Van Virge",
     "relatedCase": "Case: hybrid search voor SURF orchestrator-core",
     "relatedWebinar": "Gratis webinar",
-    "servicesTitle": "Wat wij met de WFO doen"
+    "servicesTitle": "Wat wij met de WFO doen",
+    "offer": {
+      "title": "WFO als dienst",
+      "intro": "Van een eerste domeinmodel tot een orchestrator die dag en nacht draait. Wij hosten hem, helpen je hem te bouwen en houden hem draaiend. Kies er één, of combineer alle drie.",
+      "priceTag": "Prijs op aanvraag",
+      "items": [
+        {
+          "icon": "cloud",
+          "title": "Managed hosting in de EU",
+          "desc": "Wij draaien je orchestrator voor je, op AWS ECS of op soevereine Kubernetes in de EU. Je data blijft in Europa en je kiest het platform dat past bij je compliance-eisen.",
+          "bullets": [
+            "AWS ECS in een EU-regio",
+            "Soevereine Kubernetes bij Europese providers",
+            "Beheerde PostgreSQL, back-ups en restore-tests",
+            "Upgrades van orchestrator-core en de UI",
+            "Gescheiden test-, acceptatie- en productieomgevingen"
+          ]
+        },
+        {
+          "icon": "compass",
+          "title": "Consultancy",
+          "desc": "We hebben WFO-omgevingen gebouwd voor grote netwerken en dragen bij aan orchestrator-core. We werken samen met je team, van het eerste model tot de livegang.",
+          "bullets": [
+            "Authenticatie en autorisatie: SSO/OIDC, rollen en policies",
+            "Ontwerp van je domeinmodel: producten, product blocks en subscriptions",
+            "Workflows bouwen, met geautomatiseerde tests",
+            "Monitoring: metrics, logs, alerts en mislukte processen"
+          ]
+        },
+        {
+          "icon": "shield-check",
+          "title": "SLA",
+          "desc": "Afspraken over beschikbaarheid, reactietijden en support die passen bij hoe kritiek je orchestrator is voor je netwerk.",
+          "bullets": [
+            "Reactie- en oplostijden per prioriteit",
+            "Support tijdens kantoortijden of 24/7",
+            "Securitypatches en updates inbegrepen",
+            "Een vast aanspreekpunt dat je omgeving kent"
+          ]
+        }
+      ],
+      "flexTitle": "Elk traject is maatwerk",
+      "flexText": "Geen twee netwerken zijn hetzelfde, dus we werken niet met een prijslijst. Vertel ons waar je nu staat en waar je naartoe wilt, dan sturen we een voorstel dat past. We zijn flexibel: begin met één workshop, combineer hosting met een SLA, of laat het hele platform aan ons over. De scope groeit met je mee.",
+      "flexCta": "Vraag een voorstel aan"
+    }
   },
   "ecommerce": {
     "title": "e<span>Commerce</span>",

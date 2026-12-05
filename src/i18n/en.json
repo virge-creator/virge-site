@@ -208,7 +208,7 @@
     "title": "Software Defined <span>Networking</span>",
     "description": "Automate and orchestrate your network infrastructure with battle-tested open-source tooling.",
     "metaTitle": "Software Defined Networking & Network Automation (WFO)",
-    "metaDesc": "Network automation and orchestration with the Workflow Orchestrator (WFO), proven in enterprise environments.",
+    "metaDesc": "Network automation with the Workflow Orchestrator (WFO): managed hosting in the EU, consultancy and SLAs, proven in enterprise environments.",
     "faq": [
       {
         "question": "What is the Workflow Orchestrator (WFO)?",
@@ -225,6 +225,18 @@
       {
         "question": "Can you integrate the WFO with our existing network stack?",
         "answer": "Yes. We connect it to Netbox for IPAM/DCIM, Ansible for device configuration via LSO, and your internal systems through custom APIs."
+      },
+      {
+        "question": "Where do you host the Workflow Orchestrator?",
+        "answer": "On AWS ECS in an EU region, or on sovereign Kubernetes with European providers. Either way your data stays in the EU. We help you choose based on your compliance requirements and existing infrastructure."
+      },
+      {
+        "question": "What does WFO hosting, consultancy or an SLA cost?",
+        "answer": "Prices are on request, because every project is custom. The size of your network, the number of environments and the support level you need all play a part. Get in touch and we'll send a proposal that fits."
+      },
+      {
+        "question": "Can we start with consultancy and move to hosting later?",
+        "answer": "Yes. Many teams start with a workshop or help on their domain model and workflows, and later hand over hosting and support. Services can be combined and scaled up or down as you go."
       }
     ],
     "wfoTitle": "Workflow Orchestrator (WFO)",
@@ -349,7 +361,51 @@
     "relatedTitle": "From Virge",
     "relatedCase": "Case: hybrid search for SURF orchestrator-core",
     "relatedWebinar": "Free webinar",
-    "servicesTitle": "What we do with the WFO"
+    "servicesTitle": "What we do with the WFO",
+    "offer": {
+      "title": "WFO as a service",
+      "intro": "From a first domain model to an orchestrator that runs around the clock. We host it, help you build it and keep it running. Pick one, or combine all three.",
+      "priceTag": "Price on request",
+      "items": [
+        {
+          "icon": "cloud",
+          "title": "Managed hosting in the EU",
+          "desc": "We run your orchestrator for you, on AWS ECS or on sovereign Kubernetes in the EU. Your data stays in Europe, and you choose the platform that fits your compliance requirements.",
+          "bullets": [
+            "AWS ECS in an EU region",
+            "Sovereign Kubernetes with European providers",
+            "Managed PostgreSQL, backups and restore tests",
+            "Upgrades of orchestrator-core and the UI",
+            "Separate test, acceptance and production environments"
+          ]
+        },
+        {
+          "icon": "compass",
+          "title": "Consultancy",
+          "desc": "We have built WFO setups for large networks and contribute to orchestrator-core. We work alongside your team, from the first model to go-live.",
+          "bullets": [
+            "Authentication and authorisation: SSO/OIDC, roles and policies",
+            "Domain model design: products, product blocks and subscriptions",
+            "Building workflows, with automated tests",
+            "Monitoring: metrics, logs, alerts and failed processes"
+          ]
+        },
+        {
+          "icon": "shield-check",
+          "title": "SLA",
+          "desc": "Agreements on availability, response times and support that match how critical your orchestrator is to your network.",
+          "bullets": [
+            "Response and resolution times per priority",
+            "Support during office hours or 24/7",
+            "Security patches and updates included",
+            "A fixed point of contact who knows your setup"
+          ]
+        }
+      ],
+      "flexTitle": "Every project is custom",
+      "flexText": "No two networks are the same, so we don't work from a price list. Tell us where you are now and where you want to go, and we'll send a proposal that fits. We're flexible: start with a single workshop, combine hosting with an SLA, or hand the whole platform to us. The scope can grow with you.",
+      "flexCta": "Request a proposal"
+    }
   },
   "ecommerce": {
     "title": "e<span>Commerce</span>",
