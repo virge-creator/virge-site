@@ -5,6 +5,7 @@ import FAQ from '../../components/FAQ.astro';
 import Callout from '../../components/Callout.astro';
 import ResourceLinks from '../../components/ResourceLinks.astro';
 import WfoArchitecture from '../../components/WfoArchitecture.astro';
+import WfoOffer from '../../components/WfoOffer.astro';
 import { t } from '../../i18n';
 import { breadcrumbSchema, faqSchema, serviceSchema } from '../../data/structured-data';
 import { getUpcoming, webinarPath } from '../../data/webinars';
@@ -87,6 +88,8 @@ const jsonLd = [
       </div>
     </div>
   </section>
+
+  <WfoOffer lang={lang} />
 
   <section class="sdn-docs">
     <div class="container">
