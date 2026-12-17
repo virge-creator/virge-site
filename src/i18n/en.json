@@ -37,6 +37,12 @@
     "description": "Tell us what you're working on. We'll think along and tell you honestly where we can help.",
     "button": "Get in touch"
   },
+  "networkPartners": {
+    "title": "Network partners",
+    "description": "Meet the companies in Virge’s network.",
+    "learnMore": "Meet our network partners",
+    "toren7": "Toren 7 provides IT services for small and medium-sized businesses, from cybersecurity and cloud services to digital workplaces."
+  },
   "footer": {
     "text": "Virge. Software solutions that scale",
     "company": "Virge · Remote",

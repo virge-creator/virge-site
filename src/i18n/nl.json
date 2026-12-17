@@ -37,6 +37,12 @@
     "description": "Vertel ons waar je mee bezig bent. We denken mee en zeggen eerlijk waar we kunnen helpen.",
     "button": "Neem contact op"
   },
+  "networkPartners": {
+    "title": "Netwerkpartners",
+    "description": "Maak kennis met de bedrijven in het netwerk van Virge.",
+    "learnMore": "Bekijk onze netwerkpartners",
+    "toren7": "Toren 7 levert IT-diensten voor het mkb, van cybersecurity en cloud tot digitale werkplekken."
+  },
   "footer": {
     "text": "Virge. Software oplossingen die schalen",
     "company": "Virge · Remote",

@@ -1,0 +1,123 @@
+---
+import type { Lang } from '../i18n';
+import { localePath, t } from '../i18n';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Lang;
+  teaser?: boolean;
+}
+
+const { lang, teaser = false } = Astro.props;
+const copy = t(lang).networkPartners;
+const Heading = teaser ? 'h2' : 'h1';
+const PartnerHeading = teaser ? 'h3' : 'h2';
+---
+
+<section id="network-partners" class:list={['container network-partners', { 'network-partners--teaser': teaser }]} aria-labelledby="network-partners-title">
+  <div class="network-intro">
+    <Heading id="network-partners-title">{copy.title}</Heading>
+    <p>{copy.description}</p>
+    {teaser && (
+      <a class="network-link" href={localePath(lang, '/partners/')}>
+        {copy.learnMore} <Icon name="arrow-right" size={18} />
+      </a>
+    )}
+  </div>
+  <article class="network-partner">
+    <a class="partner-logo" href="https://toren7.nl/" aria-label="Toren 7">
+      <img src="/images/partners/toren-7.png" width="366" height="200" alt="" />
+    </a>
+    <div>
+      <PartnerHeading class="partner-name">Toren 7</PartnerHeading>
+      <p>{copy.toren7}</p>
+      {!teaser && (
+        <a class="network-link" href="https://toren7.nl/">
+          toren7.nl <Icon name="arrow-up-right" size={16} />
+        </a>
+      )}
+    </div>
+  </article>
+</section>
+
+<style>
+  .network-partners {
+    padding-block: clamp(4rem, 9vw, 8rem);
+  }
+
+  .network-partners--teaser {
+    padding-block: 4rem 1rem;
+  }
+
+  .network-intro {
+    margin-bottom: 2rem;
+  }
+
+  .network-intro :is(h1, h2) {
+    color: #fff;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.15;
+    margin-bottom: .75rem;
+  }
+
+  .network-intro h2 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+  }
+
+  .network-intro p,
+  .network-partner p {
+    max-width: 62ch;
+    color: var(--text-muted);
+  }
+
+  .network-partner {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.25rem, 4vw, 2rem);
+    max-width: 50rem;
+    padding-block: 1.5rem;
+    border-block: 1px solid var(--border);
+  }
+
+  .partner-logo {
+    display: grid;
+    width: clamp(6.5rem, 18vw, 10rem);
+    padding: .8rem;
+    border-radius: var(--radius);
+    background: #fff;
+    place-items: center;
+  }
+
+  .partner-logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .partner-name {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: .25rem;
+  }
+
+  .network-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    margin-top: .75rem;
+    font-weight: 600;
+    text-underline-offset: .25em;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 4px;
+  }
+
+  @media (max-width: 480px) {
+    .network-partner {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
