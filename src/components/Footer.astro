@@ -1,6 +1,6 @@
 ---
 import type { Lang } from '../i18n';
-import { t } from '../i18n';
+import { localePath, t } from '../i18n';
 
 interface Props {
   lang?: Lang;
@@ -14,6 +14,7 @@ const i = t(lang);
     <p>&copy; {new Date().getFullYear()} {i.footer.text}</p>
     <div class="footer-links">
       <a href={`/${lang}/webinars/`}>{i.nav.webinars}</a>
+      <a href={localePath(lang, '/partners/')}>{i.networkPartners.title}</a>
       <a href={`/${lang}/privacy/`}>{i.privacy.footerLink}</a>
     </div>
   </div>
