@@ -1,6 +1,7 @@
 ---
 import type { Lang } from '../i18n';
 import { localePath, t } from '../i18n';
+import { partners } from '../data/partners';
 import Icon from './Icon.astro';
 
 interface Props {
@@ -24,20 +25,22 @@ const PartnerHeading = teaser ? 'h3' : 'h2';
       </a>
     )}
   </div>
-  <article class="network-partner">
-    <a class="partner-logo" href="https://toren7.nl/" aria-label="Toren 7">
-      <img src="/images/partners/toren-7.png" width="366" height="200" alt="" />
-    </a>
-    <div>
-      <PartnerHeading class="partner-name">Toren 7</PartnerHeading>
-      <p>{copy.toren7}</p>
-      {!teaser && (
-        <a class="network-link" href="https://toren7.nl/">
-          toren7.nl <Icon name="arrow-up-right" size={16} />
-        </a>
-      )}
-    </div>
-  </article>
+  {partners.map(({ name, url, logo, description }) => (
+    <article class="network-partner">
+      <a class="partner-logo" href={url} aria-label={name}>
+        <img src={`/images/partners/${logo.file}`} width={logo.width} height={logo.height} alt="" />
+      </a>
+      <div>
+        <PartnerHeading class="partner-name">{name}</PartnerHeading>
+        <p>{description[lang]}</p>
+        {!teaser && (
+          <a class="network-link" href={url}>
+            {new URL(url).hostname.replace(/^www\./, '')} <Icon name="arrow-up-right" size={16} />
+          </a>
+        )}
+      </div>
+    </article>
+  ))}
 </section>
 
 <style>
@@ -78,6 +81,10 @@ const PartnerHeading = teaser ? 'h3' : 'h2';
     max-width: 50rem;
     padding-block: 1.5rem;
     border-block: 1px solid var(--border);
+  }
+
+  .network-partner + .network-partner {
+    border-top: 0;
   }
 
   .partner-logo {

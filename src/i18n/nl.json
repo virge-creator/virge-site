@@ -39,9 +39,8 @@
   },
   "networkPartners": {
     "title": "Netwerkpartners",
-    "description": "Maak kennis met de bedrijven in het netwerk van Virge.",
-    "learnMore": "Bekijk onze netwerkpartners",
-    "toren7": "Toren 7 levert IT-diensten voor het mkb, van cybersecurity en cloud tot digitale werkplekken."
+    "description": "Maak kennis met de organisaties in het netwerk van Virge.",
+    "learnMore": "Bekijk onze netwerkpartners"
   },
   "footer": {
     "text": "Virge. Software oplossingen die schalen",
