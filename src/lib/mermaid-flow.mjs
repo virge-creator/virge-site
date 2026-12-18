@@ -1,8 +1,8 @@
 import { renderMermaidSVG } from 'beautiful-mermaid'
 
 // ─── Theme ────────────────────────────────────────────────────────────────────
-const VIRGE_THEME = { bg: 'transparent', fg: '#f5f0e8', accent: '#6c5ce7', muted: '#8884aa' }
-const EXTRA_SVG_VARS = '--surface:rgba(108,92,231,0.13);--border:rgba(168,85,247,0.42);--line:rgba(108,92,231,0.55)'
+const VIRGE_THEME = { bg: 'transparent', fg: '#f5f0e8', accent: '#29b6f6', muted: '#93a5c0' }
+const EXTRA_SVG_VARS = '--surface:rgba(21,101,192,0.22);--border:rgba(41,182,246,0.42);--line:rgba(41,182,246,0.55)'
 
 function esc(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')

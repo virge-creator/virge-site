@@ -71,7 +71,7 @@ const jobs = getActiveJobs();
     align-items: center;
     justify-content: space-between;
     background: var(--surface);
-    border: 1px solid rgba(139, 92, 246, 0.15);
+    border: 1px solid rgba(var(--accent2-rgb), 0.15);
     border-radius: 12px;
     padding: 1.5rem 2rem;
     text-decoration: none;
@@ -81,7 +81,7 @@ const jobs = getActiveJobs();
   .job-card:hover {
     border-color: var(--accent);
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(139, 92, 246, 0.15);
+    box-shadow: 0 8px 24px rgba(var(--accent2-rgb), 0.06);
   }
   .job-card h3 {
     font-size: 1.3rem;
@@ -115,14 +115,14 @@ const jobs = getActiveJobs();
   .job-tag {
     display: inline-block;
     padding: 0.2rem 0.6rem;
-    background: rgba(139, 92, 246, 0.22);
+    background: rgba(var(--accent2-rgb), 0.22);
     color: var(--link);
     font-size: 0.75rem;
     font-weight: 600;
     border-radius: 6px;
   }
   .job-arrow {
-    color: var(--accent);
+    color: var(--link);
     flex-shrink: 0;
     margin-left: 1.5rem;
   }

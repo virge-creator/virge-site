@@ -100,31 +100,31 @@ const lang = 'en';
 
 <style>
   .intro { text-align: center; max-width: 700px; margin: 0 auto 3rem; }
-  .intro h2 { color: #a78bfa; }
+  .intro h2 { color: var(--link); }
   .intro p { color: #94a3b8; font-size: 1.1rem; }
 
   .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; margin-bottom: 4rem; }
-  .step { background: rgba(139,92,246,0.06); border: 1px solid rgba(139,92,246,0.15); border-radius: 12px; padding: 2rem; position: relative; }
-  .step-number { position: absolute; top: -12px; left: 20px; background: #8b5cf6; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.9rem; }
+  .step { background: rgba(var(--accent2-rgb),0.06); border: 1px solid rgba(var(--accent2-rgb),0.15); border-radius: 12px; padding: 2rem; position: relative; }
+  .step-number { position: absolute; top: -12px; left: 20px; background: var(--accent); color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.9rem; }
   .step h3 { color: #e2e8f0; margin-top: 0.5rem; }
   .step p { color: #94a3b8; }
 
   .what-you-get { margin-bottom: 4rem; }
-  .what-you-get h2 { color: #a78bfa; text-align: center; margin-bottom: 2rem; }
+  .what-you-get h2 { color: var(--link); text-align: center; margin-bottom: 2rem; }
 
   .example { margin-bottom: 4rem; }
-  .example h2 { color: #a78bfa; text-align: center; margin-bottom: 2rem; }
-  .example-box { display: flex; align-items: center; gap: 2rem; background: rgba(139,92,246,0.06); border: 1px solid rgba(139,92,246,0.15); border-radius: 12px; padding: 2rem; flex-wrap: wrap; }
+  .example h2 { color: var(--link); text-align: center; margin-bottom: 2rem; }
+  .example-box { display: flex; align-items: center; gap: 2rem; background: rgba(var(--accent2-rgb),0.06); border: 1px solid rgba(var(--accent2-rgb),0.15); border-radius: 12px; padding: 2rem; flex-wrap: wrap; }
   .example-input, .example-output { flex: 1; min-width: 250px; }
-  .example-input h4, .example-output h4 { color: #a78bfa; margin-bottom: 0.5rem; }
+  .example-input h4, .example-output h4 { color: var(--link); margin-bottom: 0.5rem; }
   .example-input code { display: block; background: rgba(0,0,0,0.3); padding: 1rem; border-radius: 8px; color: #e2e8f0; font-size: 0.95rem; }
   .example-output p { color: #94a3b8; margin-bottom: 0.5rem; font-size: 0.95rem; }
-  .example-arrow { font-size: 2rem; color: #8b5cf6; font-weight: 700; }
+  .example-arrow { font-size: 2rem; color: var(--accent2); font-weight: 700; }
 
   .pricing-note { text-align: center; max-width: 600px; margin: 0 auto 3rem; }
-  .pricing-note h2 { color: #a78bfa; }
+  .pricing-note h2 { color: var(--link); }
   .pricing-note p { color: #94a3b8; }
-  .pricing-note a { color: #a78bfa; }
+  .pricing-note a { color: var(--link); }
 
   @media (max-width: 600px) {
     .example-arrow { display: none; }

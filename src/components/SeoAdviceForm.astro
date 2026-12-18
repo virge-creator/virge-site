@@ -93,10 +93,10 @@ const thanks = `/${lang}/seo/thanks/?type=free`;
   @media (max-width: 560px) { .seo-form-row { grid-template-columns: 1fr; } }
   .seo-form select {
     width: 100%; padding: 0.75rem 1rem; margin-bottom: 1.25rem;
-    background: var(--bg); border: 1px solid rgba(108,92,231,0.2); border-radius: 8px;
+    background: var(--bg); border: 1px solid rgba(var(--accent-rgb),0.2); border-radius: 8px;
     color: var(--text); font-size: 1rem; font-family: inherit;
   }
-  .seo-form select:focus { outline: none; border-color: var(--accent); }
+  .seo-form select:focus { outline: none; border-color: var(--accent2); }
   .seo-form .btn:disabled { opacity: 0.6; cursor: wait; }
   .seo-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
   .seo-form-error { margin-top: 0.85rem; color: #ff8a9a; font-size: 0.9rem; text-align: center; }

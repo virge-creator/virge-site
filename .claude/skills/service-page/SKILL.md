@@ -18,7 +18,7 @@ The SDN page (`src/pages/{en,nl}/sdn.astro`) is the reference build: origin call
 
 - `Callout.astro`: titled block with icon, HTML paragraphs and an optional button. Use for origin stories ("Started at SURF…") or a key partnership.
 - `ResourceLinks.astro`: grid of deep-link cards (icon, title, one-line description, host shown automatically for external links), plus an optional "From Virge" row for our own case studies and webinars. Pick 6–8 pages a new team should read first, not the docs' table of contents.
-- `ArchDiagram.astro`: architecture diagram in HTML/CSS, so it follows the theme and stacks on mobile. Three columns (who uses it → the product with its parts and framework, plus optional storage → what it talks to, plus optional end target), labels from i18n, `accent` in the product's colour (WFO `#5cb8ff`, ShopVirge `#e879f9`, AI `#a855f7`). Base the content on the product's own architecture docs and link that page as `source`. The eCommerce page passes the props directly; `WfoArchitecture.astro` wraps it for the SDN page.
+- `ArchDiagram.astro`: architecture diagram in HTML/CSS, so it follows the theme and stacks on mobile. Three columns (who uses it → the product with its parts and framework, plus optional storage → what it talks to, plus optional end target), labels from i18n, `accent` in the product's colour (WFO `#5cb8ff`, ShopVirge `#e879f9`, AI `#29b6f6`). Base the content on the product's own architecture docs and link that page as `source`. The eCommerce page passes the props directly; `WfoArchitecture.astro` wraps it for the SDN page.
 - Related links: our cases live in `src/pages/{lang}/cases/`; pick the next relevant webinar with `getUpcoming()` from `src/data/webinars.ts` so the link never points at a past session.
 - Icons are `lucide-static` names (`node_modules/lucide-static/icons/<name>.svg`); brand icons such as `github` do not exist there, use `git-branch`.
 
@@ -29,5 +29,7 @@ These come from review feedback on earlier pages:
 - The company is **Virge**, never "Virge.io", in visible text.
 - Links and buttons are plain words: "Details", "Sign me up". Only the back links ("← Back to services") carry an arrow.
 - Keep pill-shaped badges rare. A single line of text separated by " · " carries a list of facts better.
+- Green (`--cta`) is reserved for main buttons and the accent word in an `h1`. Text on green is `--cta-text`, never white. Links and icons stay blue.
+- Use the colour variables in `src/styles/global.css`, not hex values.
 - The accent colour in an `h1` (`<span>` in the title string) sits on the word that carries the meaning.
 - Prefer full words over contractions in headings ("do not" over "don't").

@@ -273,8 +273,8 @@ const tagRows = [allTags.slice(0, half), allTags.slice(half)];
 
   .tag-carousel-btn:hover {
     color: #fff;
-    border-color: rgba(168,85,247,0.6);
-    background: rgba(108,92,231,0.25);
+    border-color: rgba(var(--accent2-rgb),0.6);
+    background: rgba(var(--accent-rgb),0.25);
   }
 
   .tag-carousel-btn[hidden] {
@@ -289,12 +289,12 @@ const tagRows = [allTags.slice(0, half), allTags.slice(half)];
   }
 
   .tag-filter .tag:hover {
-    border-color: rgba(168,85,247,0.45);
+    border-color: rgba(var(--accent2-rgb),0.45);
   }
 
   .tag-filter .tag.is-active {
-    background: rgba(108,92,231,0.35);
-    border-color: rgba(168,85,247,0.6);
+    background: rgba(var(--accent-rgb),0.35);
+    border-color: rgba(var(--accent2-rgb),0.6);
     color: #fff;
   }
 </style>

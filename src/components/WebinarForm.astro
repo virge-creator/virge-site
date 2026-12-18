@@ -142,14 +142,14 @@ const options = getUpcoming(new Date(), limit ? limit + 2 : undefined);
   .webinar-form { padding: 0; max-width: none; }
   .webinar-form select {
     width: 100%; padding: 0.75rem 1rem; margin-bottom: 1.25rem;
-    background: var(--bg); border: 1px solid rgba(108,92,231,0.2); border-radius: 8px;
+    background: var(--bg); border: 1px solid rgba(var(--accent-rgb),0.2); border-radius: 8px;
     color: var(--text); font-size: 1rem; font-family: inherit;
   }
-  .webinar-form select:focus { outline: none; border-color: var(--accent); }
+  .webinar-form select:focus { outline: none; border-color: var(--accent2); }
   .webinar-form select.is-flash { animation: wf-flash 1.4s ease-out; }
   @keyframes wf-flash {
-    0%, 30% { border-color: var(--accent2); box-shadow: 0 0 0 4px rgba(168,85,247,0.35); }
-    100% { box-shadow: 0 0 0 0 rgba(168,85,247,0); }
+    0%, 30% { border-color: var(--accent2); box-shadow: 0 0 0 4px rgba(var(--accent2-rgb),0.35); }
+    100% { box-shadow: 0 0 0 0 rgba(var(--accent2-rgb),0); }
   }
   .webinar-form-ics { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.88rem; margin: -0.6rem 0 1.25rem; }
   .webinar-form textarea { min-height: 100px; }

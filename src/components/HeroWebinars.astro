@@ -97,10 +97,10 @@ const weekday = (date: string) => {
     padding: 1.5rem;
     border-radius: 18px;
     background:
-      radial-gradient(120% 70% at 100% 0%, rgba(168,85,247,0.16), transparent 60%),
-      rgba(18,18,42,0.78);
-    border: 1px solid rgba(108,92,231,0.28);
-    box-shadow: 0 30px 80px -40px rgba(108,92,231,0.7);
+      radial-gradient(120% 70% at 100% 0%, rgba(var(--accent2-rgb),0.08), transparent 60%),
+      rgba(var(--bg-card-rgb),0.78);
+    border: 1px solid rgba(var(--accent-rgb),0.28);
+    box-shadow: 0 30px 80px -40px rgba(var(--accent-rgb),0.28);
     backdrop-filter: blur(10px);
     opacity: 0;
     animation: hwFadeUp 0.7s ease 0.5s both;
@@ -129,7 +129,7 @@ const weekday = (date: string) => {
     --c: var(--wfo);
     position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.9rem;
     padding: 0.8rem 0.9rem; border-radius: 12px; cursor: pointer;
-    background: rgba(10,10,26,0.55); border: 1px solid rgba(108,92,231,0.18);
+    background: rgba(var(--bg-rgb),0.55); border: 1px solid rgba(var(--accent-rgb),0.18);
     transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
   }
   .hw-option[hidden] { display: none; }
@@ -137,7 +137,7 @@ const weekday = (date: string) => {
   .hw-option:hover { border-color: color-mix(in srgb, var(--c) 45%, transparent); }
   .hw-option:has(input:checked) {
     border-color: var(--c);
-    background: color-mix(in srgb, var(--c) 9%, rgba(10,10,26,0.6));
+    background: color-mix(in srgb, var(--c) 9%, rgba(var(--bg-rgb),0.6));
     box-shadow: 0 0 24px -10px var(--c);
   }
   .hw-option:has(input:focus-visible) { outline: 2px solid #fff; outline-offset: 2px; }
@@ -156,7 +156,7 @@ const weekday = (date: string) => {
   .hw-time { font-size: 0.78rem; color: var(--text-muted); }
   .hw-check {
     width: 1.15rem; height: 1.15rem; border-radius: 50%; flex-shrink: 0;
-    border: 1.5px solid rgba(196,165,255,0.45); transition: border-color 0.2s, background 0.2s;
+    border: 1.5px solid rgba(var(--link-rgb),0.45); transition: border-color 0.2s, background 0.2s;
   }
   .hw-option:has(input:checked) .hw-check {
     border-color: var(--c);
@@ -166,9 +166,9 @@ const weekday = (date: string) => {
   .hw-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-bottom: 0.75rem; }
   .hw-fields input {
     width: 100%; padding: 0.7rem 0.9rem; border-radius: 8px; font-size: 0.95rem; font-family: inherit;
-    background: var(--bg); border: 1px solid rgba(108,92,231,0.25); color: var(--text);
+    background: var(--bg); border: 1px solid rgba(var(--accent-rgb),0.25); color: var(--text);
   }
-  .hw-fields input:focus { outline: none; border-color: var(--accent); }
+  .hw-fields input:focus { outline: none; border-color: var(--accent2); }
   .hw-submit { width: 100%; }
   .hero-webinars .form-privacy { font-size: 0.75rem; margin-top: 0.6rem; }
 

@@ -29,6 +29,9 @@
   --link: #9db8ee;
   --accent-btn: #376dd9;
   --accent-btn-hover: #2c5fc4;
+  --cta: #376dd9;
+  --cta-hover: #2c5fc4;
+  --cta-text: #fff;
   --font-display: 'Sora', 'Segoe UI', sans-serif;
   --font-body: 'Manrope', 'Segoe UI', sans-serif;
   --radius: 12px;
