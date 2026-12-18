@@ -131,10 +131,10 @@ const external = /^https?:/.test(source.href);
   .arch-core {
     display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;
     padding: 0.7rem 0.9rem; border-radius: 10px;
-    background: linear-gradient(120deg, color-mix(in srgb, var(--arch-c) 55%, transparent), color-mix(in srgb, var(--arch-c) 20%, var(--accent)));
+    background: var(--arch-c); color: var(--cta-text);
   }
-  .arch-core strong { color: #fff; font-family: ui-monospace, monospace; font-size: 0.95rem; }
-  .arch-core small { color: rgba(255,255,255,0.85); font-size: 0.8rem; }
+  .arch-core strong { font-family: ui-monospace, monospace; font-size: 0.95rem; }
+  .arch-core small { font-size: 0.8rem; }
 
   /* Connectors: horizontal arrows between columns, short vertical ones inside a column. */
   .arch-arrow { position: relative; height: 2px; margin: 0 0.4rem; background: rgba(var(--accent2-rgb),0.55); }
