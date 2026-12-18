@@ -11,15 +11,6 @@ export interface Partner {
 /** Network partners, in display order on the homepage teaser and /partners/. */
 export const partners: Partner[] = [
   {
-    name: 'Toren 7',
-    url: 'https://toren7.nl/',
-    logo: { file: 'toren-7.png', width: 366, height: 200 },
-    description: {
-      en: 'Toren 7 provides IT services for small and medium-sized businesses, from cybersecurity and cloud services to digital workplaces.',
-      nl: 'Toren 7 levert IT-diensten voor het mkb, van cybersecurity en cloud tot digitale werkplekken.',
-    },
-  },
-  {
     name: 'SURF',
     url: 'https://www.surf.nl/',
     logo: { file: 'surf.png', width: 306, height: 156 },
@@ -35,6 +26,15 @@ export const partners: Partner[] = [
     description: {
       en: 'GÉANT is the collaboration of European national research and education networks, and connects researchers, academics and students through a pan-European network.',
       nl: 'GÉANT is het samenwerkingsverband van Europese nationale onderzoeks- en onderwijsnetwerken en verbindt onderzoekers, docenten en studenten via een pan-Europees netwerk.',
+    },
+  },
+  {
+    name: 'Toren 7',
+    url: 'https://toren7.nl/',
+    logo: { file: 'toren-7.png', width: 366, height: 200 },
+    description: {
+      en: 'Toren 7 provides IT services for small and medium-sized businesses, from cybersecurity and cloud services to digital workplaces.',
+      nl: 'Toren 7 levert IT-diensten voor het mkb, van cybersecurity en cloud tot digitale werkplekken.',
     },
   },
 ];
