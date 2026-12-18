@@ -202,8 +202,6 @@ const next = getUpcoming(now, 1)[0];
 
 <style>
   .wcal {
-    --wfo: #5cb8ff;
-    --shopvirge: #e879f9;
     position: relative;
     padding: 2rem;
     border-radius: 20px;
@@ -250,17 +248,17 @@ const next = getUpcoming(now, 1)[0];
   .wcal-wd--wed { color: var(--link); font-weight: 700; }
   .wcal-day {
     position: relative; aspect-ratio: 1; display: grid; place-items: center;
-    border-radius: 9px; font-size: 0.88rem; color: rgba(224,224,240,0.7); font-variant-numeric: tabular-nums;
+    border-radius: 9px; font-size: 0.88rem; color: rgba(227,233,244,0.7); font-variant-numeric: tabular-nums;
   }
-  .wcal-day.is-past:not(.is-webinar) { color: rgba(161,161,196,0.35); }
+  .wcal-day.is-past:not(.is-webinar) { color: rgba(180,193,214,0.35); }
   .wcal-day.is-today { box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.65); color: #fff; font-weight: 700; }
 
-  .wcal-day.is-webinar { --c: var(--accent2); color: #fff; font-weight: 800; text-decoration: none; cursor: pointer; isolation: isolate; }
+  .wcal-day.is-webinar { --c: var(--accent2); color: var(--cta-text); font-weight: 800; text-decoration: none; cursor: pointer; isolation: isolate; }
   .wcal-day.is-wfo { --c: var(--wfo); }
   .wcal-day.is-shopvirge { --c: var(--shopvirge); }
   .wcal-day.is-webinar::before {
     content: ''; position: absolute; inset: 0; border-radius: inherit; z-index: -1;
-    background: linear-gradient(140deg, color-mix(in srgb, var(--c) 85%, #fff 0%), color-mix(in srgb, var(--c) 45%, var(--accent)));
+    background: var(--c);
     box-shadow: 0 0 18px -2px color-mix(in srgb, var(--c) 70%, transparent);
     transition: transform 0.2s, box-shadow 0.2s;
   }
@@ -276,7 +274,7 @@ const next = getUpcoming(now, 1)[0];
   }
   .wcal-day.is-webinar.is-past { opacity: 0.4; }
   .wcal-day.is-webinar.is-past::before { box-shadow: none; }
-  .wcal-dot { position: absolute; bottom: 4px; width: 4px; height: 4px; border-radius: 50%; background: #fff; opacity: 0.85; }
+  .wcal-dot { position: absolute; bottom: 4px; width: 4px; height: 4px; border-radius: 50%; background: currentColor; opacity: 0.85; }
   .wcal-num { position: relative; }
 
   .wcal-day.is-next::after {

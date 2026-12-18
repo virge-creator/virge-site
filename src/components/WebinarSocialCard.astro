@@ -90,7 +90,7 @@ const formats = [
   .social-banner-frame { overflow-x: auto; padding: 0 1.5rem; margin-bottom: 3rem; }
 
   .social-banner {
-    --c: #5cb8ff;
+    --c: var(--wfo);
     position: relative; overflow: hidden; isolation: isolate;
     width: 1200px; height: 627px; margin: 0 auto; flex-shrink: 0;
     display: flex; flex-direction: column; padding: 48px 60px;
@@ -98,7 +98,7 @@ const formats = [
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
     line-height: 1.2;
   }
-  .social-banner.is-shopvirge { --c: #e879f9; }
+  .social-banner.is-shopvirge { --c: var(--shopvirge); }
   .sb-glow {
     position: absolute; inset: 0; z-index: -1;
     background:
