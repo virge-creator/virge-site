@@ -13,6 +13,8 @@
   --cta: #3ddc97;             /* main buttons and the accent word in an h1, nothing else */
   --cta-hover: #6be7b1;
   --cta-text: #0c1e48;        /* 9.2:1 on --cta; white text on it is unreadable */
+  --wfo: #5cb8ff;             /* product colours; text on top is --cta-text, not white */
+  --shopvirge: #ffb547;
   --accent-btn: #1565c0;      /* secondary filled controls with white text */
   --accent-btn-hover: #1a6fcf;
   --gradient: linear-gradient(135deg, var(--accent), var(--accent2));

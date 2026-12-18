@@ -42,14 +42,14 @@ const weekday = formatWebinarDate(w.date, lang, { weekday: 'short' }).replace('.
 
 <style>
   .webinar-card {
-    --product: #5cb8ff;
+    --product: var(--wfo);
     display: grid; grid-template-columns: auto 1fr; gap: 1.5rem;
     padding: 1.75rem; border-radius: var(--radius);
     background: linear-gradient(160deg, rgba(var(--accent-rgb),0.10), rgba(var(--bg-card-rgb),0.6) 55%);
     border: 1px solid rgba(var(--accent-rgb),0.18);
     transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
   }
-  .webinar-card--shopvirge { --product: #e879f9; }
+  .webinar-card--shopvirge { --product: var(--shopvirge); }
   .webinar-card:hover {
     border-color: color-mix(in srgb, var(--product) 55%, transparent);
     transform: translateY(-2px);
