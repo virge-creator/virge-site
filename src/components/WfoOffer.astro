@@ -53,8 +53,8 @@ const o = t(lang).sdn.offer;
   .wfo-offer-card {
     display: flex;
     flex-direction: column;
-    background: rgba(18, 18, 42, 0.5);
-    border: 1px solid rgba(108, 92, 231, 0.12);
+    background: rgba(var(--bg-card-rgb), 0.5);
+    border: 1px solid rgba(var(--accent-rgb), 0.12);
     border-radius: var(--radius);
     padding: 2rem;
   }
@@ -66,7 +66,7 @@ const o = t(lang).sdn.offer;
     width: 2.6rem;
     height: 2.6rem;
     border-radius: 10px;
-    background: rgba(108, 92, 231, 0.18);
+    background: rgba(var(--accent-rgb), 0.18);
     color: var(--link);
     margin-bottom: 1rem;
   }
@@ -108,7 +108,7 @@ const o = t(lang).sdn.offer;
     letter-spacing: 0.04em;
     text-transform: uppercase;
     color: var(--link);
-    border: 1px solid rgba(108, 92, 231, 0.35);
+    border: 1px solid rgba(var(--accent-rgb), 0.35);
     border-radius: 999px;
     padding: 0.3rem 0.8rem;
   }
@@ -121,8 +121,8 @@ const o = t(lang).sdn.offer;
     margin-top: 2rem;
     padding: 2rem;
     border-radius: var(--radius);
-    background: rgba(139, 92, 246, 0.1);
-    border: 1px solid rgba(139, 92, 246, 0.2);
+    background: rgba(var(--accent2-rgb), 0.1);
+    border: 1px solid rgba(var(--accent2-rgb), 0.2);
   }
 
   .wfo-offer-flex h3 { margin: 0 0 0.5rem; }

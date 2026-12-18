@@ -123,12 +123,12 @@ const label = en ? 'Discuss an integration' : 'Bespreek een integratie';
   .dock-webinar {
     display: flex; align-items: center; justify-content: center; gap: .55rem;
     width: 100%; margin: .75rem 0 0; padding: .7rem 1rem;
-    border: 1px solid rgba(108,92,231,.4); border-radius: 18px;
-    background: rgb(18,18,42); color: var(--link); font-size: .85rem; font-weight: 600; line-height: 1.4; text-align: center;
+    border: 1px solid rgba(var(--accent-rgb),.4); border-radius: 18px;
+    background: rgb(var(--bg-card-rgb)); color: var(--link); font-size: .85rem; font-weight: 600; line-height: 1.4; text-align: center;
     transition: background .18s ease-out, color .18s ease-out, border-color .18s ease-out;
   }
   .dock-webinar :global(svg) { flex-shrink: 0; }
-  .dock-webinar:hover { background: rgba(108,92,231,.22); border-color: var(--link); color: #fff; text-decoration: none; }
+  .dock-webinar:hover { background: rgba(var(--accent-rgb),.22); border-color: var(--link); color: #fff; text-decoration: none; }
   .dock-webinar:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 
   /* Wide screens: no tab. The card sits right beside the article (1100px, centred) on its left, starts level with the bottom of the page header and settles at the middle of the viewport height while scrolling. */
@@ -146,7 +146,7 @@ const label = en ? 'Discuss an integration' : 'Bespreek een integratie';
 
   @media (max-width: 700px) {
     .dock-tabs { top: auto; bottom: 1rem; left: 1rem; transform: none; }
-    .dock-tab { writing-mode: horizontal-tb; width: 48px; height: 48px; padding: 0; justify-content: center; border: 1px solid rgba(108,92,231,.5); border-radius: 50%; box-shadow: 0 10px 28px -10px rgba(0,0,0,.7); }
+    .dock-tab { writing-mode: horizontal-tb; width: 48px; height: 48px; padding: 0; justify-content: center; border: 1px solid rgba(var(--accent-rgb),.5); border-radius: 50%; box-shadow: 0 10px 28px -10px rgba(0,0,0,.7); }
     .dock-tab span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .dock-tab:hover, .dock-tab.is-open { padding: 0; }
     .dock-panel { right: .75rem; left: .75rem; width: auto; top: auto; bottom: 4.9rem; transform: none; max-height: calc(100dvh - 7rem); animation-name: dockInMobile; }

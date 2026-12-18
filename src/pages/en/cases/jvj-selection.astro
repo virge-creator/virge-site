@@ -230,10 +230,10 @@ const referralSteps = [
   .case-header {
     margin-bottom: 3rem;
     padding: 2rem;
-    border: 1px solid rgba(108,92,231,0.16);
+    border: 1px solid rgba(var(--accent-rgb),0.16);
     border-radius: 12px;
     background:
-      radial-gradient(circle at 84% 20%, rgba(168,85,247,0.18), transparent 28%),
+      radial-gradient(circle at 84% 20%, rgba(var(--accent2-rgb),0.09), transparent 28%),
       linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.01));
   }
 
@@ -291,7 +291,7 @@ const referralSteps = [
 
   .case-content code {
     font-size: 0.85em;
-    background: rgba(108,92,231,0.12);
+    background: rgba(var(--accent-rgb),0.12);
     padding: 0.1em 0.4em;
     border-radius: 4px;
     color: var(--link);
@@ -301,7 +301,7 @@ const referralSteps = [
     width: min(100%, var(--case-visual-width));
     height: auto;
     border-radius: var(--radius);
-    border: 1px solid rgba(108,92,231,0.15);
+    border: 1px solid rgba(var(--accent-rgb),0.15);
     margin: 1.5rem auto;
     display: block;
   }
@@ -309,8 +309,8 @@ const referralSteps = [
   .screenshot-placeholder {
     width: min(100%, var(--case-visual-width));
     aspect-ratio: 16 / 9;
-    background: rgba(108,92,231,0.05);
-    border: 1px dashed rgba(108,92,231,0.3);
+    background: rgba(var(--accent-rgb),0.05);
+    border: 1px dashed rgba(var(--accent-rgb),0.3);
     border-radius: var(--radius);
     display: flex;
     flex-direction: column;
@@ -342,7 +342,7 @@ const referralSteps = [
 
   .screenshot-hint code {
     font-size: 0.75em;
-    background: rgba(108,92,231,0.12);
+    background: rgba(var(--accent-rgb),0.12);
     padding: 0.1em 0.4em;
     border-radius: 4px;
     color: var(--link);

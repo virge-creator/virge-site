@@ -146,10 +146,10 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
     gap: 0.45rem;
     padding: 0.3rem 0.6rem;
     background: none;
-    border: 1px solid rgba(139,92,246,0.5);
+    border: 1px solid rgba(var(--accent2-rgb),0.5);
     border-radius: 8px;
     cursor: pointer;
-    color: #a78bfa;
+    color: var(--link);
     transition: background 0.2s, color 0.2s, border-color 0.2s;
   }
   .lang-current .lang-code {
@@ -163,8 +163,8 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
   }
   .lang-switch:hover .lang-current,
   .lang-switch:focus-within .lang-current {
-    background: rgba(139,92,246,0.15);
-    border-color: rgba(139,92,246,0.8);
+    background: rgba(var(--accent2-rgb),0.15);
+    border-color: rgba(var(--accent2-rgb),0.8);
     color: #c4b5fd;
   }
   .lang-switch:hover .chevron,
@@ -177,7 +177,7 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
     top: calc(100% + 0.5rem);
     right: 0;
     min-width: 170px;
-    background: linear-gradient(160deg, #16143a 0%, #0d0c24 100%);
+    background: linear-gradient(160deg, var(--bg-card) 0%, var(--bg-deep) 100%);
     border-radius: var(--radius);
     padding: 0.4rem;
     list-style: none;
@@ -185,7 +185,7 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
     box-shadow:
       inset 0 0 0 1px rgba(255,255,255,0.1),
       0 12px 36px rgba(0,0,0,0.55),
-      0 0 22px 4px rgba(108,92,231,0.18);
+      0 0 22px 4px rgba(var(--accent-rgb),0.072);
     opacity: 0;
     visibility: hidden;
     transform: translateY(-8px) scale(0.97);
@@ -218,7 +218,7 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
   }
   .lang-option:hover {
     color: #fff;
-    background: rgba(108,92,231,0.2);
+    background: rgba(var(--accent-rgb),0.2);
     text-decoration: none;
   }
   .lang-option.active {
@@ -226,7 +226,7 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
   }
   .lang-option .check {
     margin-left: auto;
-    color: #a78bfa;
+    color: var(--link);
   }
 
   /* Uniform link size */
@@ -257,7 +257,7 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
   }
   .dropdown li a.active {
     color: #fff;
-    background: rgba(108,92,231,0.2);
+    background: rgba(var(--accent-rgb),0.2);
   }
 
   /* Dropdown */
@@ -292,7 +292,7 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
     top: calc(100% + 0.5rem);
     left: -0.75rem;
     min-width: 180px;
-    background: linear-gradient(160deg, #16143a 0%, #0d0c24 100%);
+    background: linear-gradient(160deg, var(--bg-card) 0%, var(--bg-deep) 100%);
     border-radius: var(--radius);
     padding: 0.4rem;
     list-style: none;
@@ -300,7 +300,7 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
     box-shadow:
       inset 0 0 0 1px rgba(255,255,255,0.1),
       0 12px 36px rgba(0,0,0,0.55),
-      0 0 22px 4px rgba(108,92,231,0.18);
+      0 0 22px 4px rgba(var(--accent-rgb),0.072);
     opacity: 0;
     visibility: hidden;
     transform: translateY(-8px) scale(0.97);
@@ -314,7 +314,7 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
     inset: 0;
     background: radial-gradient(
       200px circle at var(--mx, -999px) var(--my, -999px),
-      rgba(108,92,231,0.18),
+      rgba(var(--accent-rgb),0.09),
       transparent 70%
     );
     pointer-events: none;
@@ -344,7 +344,7 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
   }
   .dropdown li a:hover {
     color: #fff;
-    background: rgba(108,92,231,0.2);
+    background: rgba(var(--accent-rgb),0.2);
     text-decoration: none;
   }
 
@@ -434,12 +434,12 @@ const servicesActive = sectionActive(`${base}services`) || serviceItems.some((s)
       width: auto;
     }
     .lang-option {
-      border: 1px solid rgba(139,92,246,0.35);
+      border: 1px solid rgba(var(--accent2-rgb),0.35);
       padding: 0.4rem 0.75rem;
     }
     .lang-option.active {
-      border-color: rgba(139,92,246,0.8);
-      background: rgba(139,92,246,0.15);
+      border-color: rgba(var(--accent2-rgb),0.8);
+      background: rgba(var(--accent2-rgb),0.15);
     }
     .lang-option .check {
       display: none;

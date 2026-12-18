@@ -112,8 +112,8 @@ const lang = 'en';
     color: inherit;
     background:
       linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01)),
-      rgba(18,18,42,0.58);
-    border: 1px solid rgba(108,92,231,0.18);
+      rgba(var(--bg-card-rgb),0.58);
+    border: 1px solid rgba(var(--accent-rgb),0.18);
     border-radius: 12px;
     padding: 1rem;
     position: relative;
@@ -122,8 +122,8 @@ const lang = 'en';
   }
 
   .case-card:hover {
-    border-color: rgba(168,85,247,0.45);
-    box-shadow: 0 18px 48px rgba(0,0,0,0.28), 0 0 28px rgba(108,92,231,0.12);
+    border-color: rgba(var(--accent2-rgb),0.45);
+    box-shadow: 0 18px 48px rgba(0,0,0,0.28), 0 0 28px rgba(var(--accent-rgb),0.048);
     transform: translateY(-3px);
     text-decoration: none;
   }
@@ -133,8 +133,8 @@ const lang = 'en';
     border-radius: 8px;
     padding: 1.5rem;
     background:
-      radial-gradient(circle at 18% 20%, rgba(168,85,247,0.42), transparent 28%),
-      linear-gradient(135deg, #4833b8 0%, #2593e5 100%);
+      radial-gradient(circle at 18% 20%, rgba(var(--accent2-rgb),0.21), transparent 28%),
+      linear-gradient(135deg, var(--accent-deep) 0%, var(--accent) 100%);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -180,7 +180,7 @@ const lang = 'en';
 
   .case-card-visual--wfo {
     background: #fff;
-    color: #12122a;
+    color: var(--bg-card);
     align-items: center;
     justify-content: center;
     gap: clamp(0.75rem, 2vw, 1.5rem);
@@ -211,7 +211,7 @@ const lang = 'en';
     border: 1px solid var(--link);
     border-radius: 12px;
     background: #fff;
-    color: #12122a;
+    color: var(--bg-card);
     font-size: 1rem;
     line-height: 1;
   }
@@ -266,7 +266,7 @@ const lang = 'en';
     gap: 1rem;
     margin-top: auto;
     padding-top: 0.75rem;
-    border-top: 1px solid rgba(108,92,231,0.1);
+    border-top: 1px solid rgba(var(--accent-rgb),0.1);
   }
 
   .case-card-meta {

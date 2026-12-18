@@ -48,7 +48,7 @@ const i = t(lang);
 </Layout>
 
 <style>
-  .page-header :global(h1 span) { color: var(--accent2) !important; }
+  .page-header :global(h1 span) { color: var(--cta) !important; }
   .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
   .privacy-promises-section { padding: 1.5rem 0 1rem; }
@@ -57,11 +57,11 @@ const i = t(lang);
   }
   .privacy-promises li {
     display: flex; flex-direction: column; gap: 0.35rem; padding: 1.4rem;
-    border-radius: var(--radius); background: rgba(18,18,42,0.6); border: 1px solid rgba(108,92,231,0.18);
+    border-radius: var(--radius); background: rgba(var(--bg-card-rgb),0.6); border: 1px solid rgba(var(--accent-rgb),0.18);
   }
   .privacy-promise-icon {
     width: 2.6rem; height: 2.6rem; border-radius: 10px; display: grid; place-items: center; margin-bottom: 0.5rem;
-    background: rgba(108,92,231,0.15); color: var(--link);
+    background: rgba(var(--accent-rgb),0.15); color: var(--link);
   }
   .privacy-promises strong { color: #fff; font-size: 1.05rem; }
   .privacy-promises li > span:last-child { color: var(--text-muted); font-size: 0.9rem; line-height: 1.5; }
@@ -72,5 +72,5 @@ const i = t(lang);
   .privacy-block h2 { font-size: 1.35rem; margin-bottom: 0.75rem; }
   .privacy-block p { line-height: 1.75; margin-bottom: 0.75rem; }
   .privacy-block :global(ul) { padding-left: 1.25rem; margin-bottom: 0.75rem; display: flex; flex-direction: column; gap: 0.4rem; }
-  .privacy-updated { color: var(--text-muted); font-size: 0.85rem; border-top: 1px solid rgba(108,92,231,0.15); padding-top: 1.25rem; }
+  .privacy-updated { color: var(--text-muted); font-size: 0.85rem; border-top: 1px solid rgba(var(--accent-rgb),0.15); padding-top: 1.25rem; }
 </style>
